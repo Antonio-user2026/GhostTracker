@@ -1,0 +1,26 @@
+# ── Binaire compilé ──────────────────────────────
+ghosttracker
+
+# ── Objets de compilation ────────────────────────
+obj/
+*.o
+
+# ── Fichiers de configuration sensibles ─────────
+include/config.h
+
+# ── Résultats d'analyse ──────────────────────────
+output/
+*.txt
+*.json
+*.html
+
+# ── IDE / éditeurs ───────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# ── Systèmes d'exploitation ──────────────────────
+.DS_Store
+Thumbs.db
